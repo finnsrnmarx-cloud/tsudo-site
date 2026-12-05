@@ -369,7 +369,7 @@ Test Suite 'CSVExportTests' started
           <li class="card" data-reveal>
             <svg class="card-ico" aria-hidden="true"><use href="#i-replay"/></svg>
             <h3>Prompt reuse</h3>
-            <p>Later prompts are read in <strong>under 0.5 s</strong>, instead of 2.6 s for the first.</p>
+            <p>Later prompts are read in <strong>under 0.5 s</strong>, instead of 2.6 s for the first (earlier headless run).</p>
           </li>
         </ul>
         <p class="footnote" id="speed-note">* Benchmarked on my own Mac (M5 Pro, 48 GB), Qwen4-35B-A3B 4-bit MLX; yours will vary. MTP: in the app (test build, tool chats, thinking on), two chats per setting; the earlier headless run was a 3-round chat run twice. N-gram: a single live tool task in the app. Prompt reuse: the headless run.</p>
@@ -921,7 +921,7 @@ Test Suite 'CSVExportTests' started
           <details class="qa" data-reveal>
             <summary><span>How fast is it?</span><svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
             <div class="qa-body">
-              <p>In the app on my Mac, Qwen4-35B-A3B with MTP ran at 55–63 tokens per second, against about 45 without it (42–53 vs 29–31 in an earlier headless run). Later prompts in a chat are read in under 0.5 s thanks to prompt reuse.</p>
+              <p>In the app on my Mac, Qwen4-35B-A3B with MTP ran at 55–63 tokens per second, against about 45 without it (42–53 vs 29–31 in an earlier headless run). In the earlier headless run, later prompts in a chat were read in under 0.5 s thanks to prompt reuse.</p>
               <p class="footnote">Benchmarked on my own Mac (M5 Pro, 48 GB), Qwen4-35B-A3B 4-bit MLX; yours will vary.</p>
             </div>
           </details>
