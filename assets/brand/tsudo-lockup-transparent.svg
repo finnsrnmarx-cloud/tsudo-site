@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1115" height="360" viewBox="0 0 1115 360">
+  <defs>
+    <linearGradient id="ink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1F1E23"/>
+      <stop offset="1" stop-color="#101012"/>
+    </linearGradient>
+    <linearGradient id="lav" gradientUnits="userSpaceOnUse" x1="240" y1="384" x2="784" y2="650">
+      <stop offset="0" stop-color="#E4DAFF"/>
+      <stop offset="0.55" stop-color="#C9B6FF"/>
+      <stop offset="1" stop-color="#A58BFF"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="512" cy="520" r="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#B49CFF" stop-opacity="0.16"/>
+      <stop offset="0.6" stop-color="#B49CFF" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#B49CFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="0.35" stop-color="#FFFFFF" stop-opacity="0.03"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.07"/>
+    </linearGradient>
+    <filter id="glow" filterUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="drop" filterUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12"/>
+      <feOffset dy="12"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.38"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g transform="translate(80.00 80.00) scale(0.63291) translate(-216 -360)">
+    <path class="lt" d="M 352 388 L 240 512 L 352 636" fill="none" stroke="url(#lav)" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="dot1" d="M 436 410 L 448 442" fill="none" stroke="url(#lav)" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="dot2" d="M 516 398 L 528 430" fill="none" stroke="url(#lav)" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="sweep" d="M 606 384 C 600 488 552 590 428 650" fill="none" stroke="url(#lav)" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="gt" d="M 672 388 L 784 512 L 672 636" fill="none" stroke="url(#lav)" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="M655.0 -1118H439.0V-1384H179.0V-1118H20.0V-914H179.0V-293C179.0 -95 298.0 15 512.0 15C567.0 15 629.0 8 686.0 -9L645.0 -210C620.0 -204 574.0 -197 550.0 -197C471.0 -197 439.0 -234 439.0 -315V-914H655.0ZM1212.32 23C1494.32 23 1692.32 -123 1692.32 -335C1692.32 -492 1591.32 -592 1379.32 -637L1189.32 -677C1075.32 -702 1030.32 -743 1030.32 -808C1030.32 -884 1114.32 -938 1224.32 -938C1344.32 -938 1408.32 -876 1434.32 -798L1666.32 -844C1621.32 -1017 1474.32 -1132 1221.32 -1132C953.3199999999999 -1132 770.3199999999999 -999 770.3199999999999 -792C770.3199999999999 -628 873.3199999999999 -525 1084.32 -479L1275.32 -438C1377.32 -416 1426.32 -375 1426.32 -310C1426.32 -234 1345.32 -176 1217.32 -176C1090.32 -176 1012.3199999999999 -229 982.3199999999999 -340L739.3199999999999 -294C778.3199999999999 -91 955.3199999999999 23 1212.32 23ZM2225.64 14C2387.64 14 2504.64 -64 2571.64 -224L2573.64 0H2820.64V-1118H2559.64V-463C2559.64 -301 2459.64 -207 2321.64 -207C2185.64 -207 2102.64 -297 2102.64 -447V-1118H1842.6399999999999V-407C1842.6399999999999 -138 1995.6399999999999 14 2225.64 14ZM3436.96 20C3629.96 20 3715.96 -96 3756.96 -177H3772.96V0H4027.96V-1490H3767.96V-933H3756.96C3716.96 -1012 3634.96 -1132 3435.96 -1132C3177.96 -1132 2975.96 -929 2975.96 -557C2975.96 -190 3171.96 20 3436.96 20ZM3507.96 -194C3333.96 -194 3241.96 -348 3241.96 -558C3241.96 -766 3331.96 -918 3507.96 -918C3678.96 -918 3772.96 -776 3772.96 -558C3772.96 -340 3676.96 -194 3507.96 -194ZM4716.28 23C5042.28 23 5251.28 -209 5251.28 -553C5251.28 -901 5042.28 -1132 4716.28 -1132C4390.28 -1132 4182.28 -901 4182.28 -553C4182.28 -209 4390.28 23 4716.28 23ZM4716.28 -188C4535.28 -188 4447.28 -350 4447.28 -554C4447.28 -760 4535.28 -921 4716.28 -921C4898.28 -921 4987.28 -760 4987.28 -554C4987.28 -350 4898.28 -188 4716.28 -188Z" fill="#F2EEFF" transform="translate(518.68 234.00) scale(0.09660)"/>
+</svg>

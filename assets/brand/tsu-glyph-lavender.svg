@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="ink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1F1E23"/>
+      <stop offset="1" stop-color="#101012"/>
+    </linearGradient>
+    <linearGradient id="lav" gradientUnits="userSpaceOnUse" x1="240" y1="384" x2="784" y2="650">
+      <stop offset="0" stop-color="#E4DAFF"/>
+      <stop offset="0.55" stop-color="#C9B6FF"/>
+      <stop offset="1" stop-color="#A58BFF"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="512" cy="520" r="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#B49CFF" stop-opacity="0.16"/>
+      <stop offset="0.6" stop-color="#B49CFF" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#B49CFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="0.35" stop-color="#FFFFFF" stop-opacity="0.03"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.07"/>
+    </linearGradient>
+    <filter id="glow" filterUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="drop" filterUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12"/>
+      <feOffset dy="12"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.38"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g>
+    <path class="lt" d="M 352 388 L 240 512 L 352 636" fill="none" stroke="url(#lav)" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="dot1" d="M 436 410 L 448 442" fill="none" stroke="url(#lav)" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="dot2" d="M 516 398 L 528 430" fill="none" stroke="url(#lav)" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="sweep" d="M 606 384 C 600 488 552 590 428 650" fill="none" stroke="url(#lav)" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="gt" d="M 672 388 L 784 512 L 672 636" fill="none" stroke="url(#lav)" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
