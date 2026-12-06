@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>tsudo — Not just a chat. A harness for anything.</title>
-  <meta name="description" content="tsudo runs Qwen4 on your own Mac and does real work in your files, terminal and browser, asking before risky steps. Free public beta for Apple silicon Macs with macOS 26 or newer.">
+  <meta name="description" content="tsudo runs the model you choose on your own Mac and does real work in your files, terminal and browser, asking before risky steps. Free public beta coming soon for Apple silicon Macs with macOS 26 or newer.">
   <meta name="theme-color" content="#101012">
   <meta name="color-scheme" content="dark">
   <!-- Served by GitHub Pages at tsudo.dev (custom domain; see Marketing/site/CNAME). -->
@@ -12,7 +12,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="tsudo">
   <meta property="og:title" content="tsudo — Not just a chat. A harness for anything.">
-  <meta property="og:description" content="A local AI agent for your Mac. Runs Qwen4 on your Mac and does real work, asking before risky steps.">
+  <meta property="og:description" content="A local AI agent for your Apple silicon Mac. You choose the model, and it does real work, asking before risky steps.">
   <meta property="og:url" content="https://tsudo.dev/">
   <meta property="og:image" content="https://tsudo.dev/assets/og.png">
   <meta property="og:image:width" content="1200">
@@ -117,7 +117,7 @@
         </div>
         <p class="eyebrow-chip hero-seq" style="--d:0"><span class="pulse" aria-hidden="true"></span><a class="chip-link" href="#updates">tsudo.dev is live · first public release coming soon <span aria-hidden="true">→</span></a></p>
         <h1 class="hero-title" id="hero-title" data-split>Not just a chat.<br> A harness for <em>anything.</em></h1>
-        <p class="hero-sub hero-seq" style="--d:1">tsudo runs Qwen4 on your own Mac and does real work in your files, terminal and browser — asking before risky steps.</p>
+        <p class="hero-sub hero-seq" style="--d:1">tsudo runs the model you choose on your own Mac and does real work in your files, terminal and browser — asking before risky steps.</p>
         <div class="hero-ctas hero-seq" style="--d:2">
           <a class="btn btn-primary" href="#download">Mac beta — coming soon</a>
           <a class="btn btn-glass" href="#film" data-watch><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg>Watch the film</a>
@@ -223,7 +223,7 @@
     <!-- STATEMENT ----------------------------------------------------------->
     <section class="statement" aria-label="What tsudo is">
       <div class="wrap">
-        <p class="statement-text" data-fill>tsudo isn’t another chat window. It’s a harness: a model that runs on your Mac, with the tools to get real work done. It reads and edits your files, runs commands, browses the sites you allow and — in an experimental mode — uses your Mac apps. Every change shows as a diff. Risky steps wait for your yes.</p>
+        <p class="statement-text" data-fill>tsudo isn’t another chat window. It’s a harness: a model that runs on your Mac, with the tools to get real work done. It reads and edits your files, runs commands, browses the sites you allow and — in an experimental mode — uses your Mac apps. Every file edit shows as a diff, and each chat’s Access mode decides which steps wait for your yes.</p>
       </div>
     </section>
 
@@ -289,7 +289,7 @@ Test Suite 'CSVExportTests' started
           <li class="card" data-reveal>
             <svg class="card-ico" aria-hidden="true"><use href="#i-file"/></svg>
             <h3>Files &amp; diffs</h3>
-            <p>Works in a folder you choose; chats without one share Local Chat’s folder. Every change shows as a diff, and an edit can be reverted exactly.</p>
+            <p>Works in a folder you choose; chats without one share a private folder (Local Chat) inside tsudo’s data. Every file edit shows as a diff, and Revert puts it back exactly if the file hasn’t changed since.</p>
           </li>
           <li class="card" data-reveal>
             <svg class="card-ico" aria-hidden="true"><use href="#i-terminal"/></svg>
@@ -299,12 +299,12 @@ Test Suite 'CSVExportTests' started
           <li class="card" data-reveal>
             <svg class="card-ico" aria-hidden="true"><use href="#i-globe"/></svg>
             <h3>Built-in browser</h3>
-            <p>Opens your pages and the sites you allow. Asks before it presses a pay, buy or checkout button. It goes by the button’s label, so check what you allow.</p>
+            <p>Opens your pages and the sites you allow. Asks every time, even in Full Access, before it presses a control labelled like pay, buy, checkout or place order. It goes by the label, so check what you allow.</p>
           </li>
           <li class="card" data-reveal>
             <svg class="card-ico" aria-hidden="true"><use href="#i-apps"/></svg>
             <h3>Mac apps <span class="tag">experimental</span></h3>
-            <p>Uses the Mac apps you allow, with your permission. Some steps move your pointer and bring the app forward; it asks once per app in each task. Needs Accessibility and Screen Recording.</p>
+            <p>Uses your Mac apps, asking as the chat’s Access mode says. Steps that need your pointer move it and bring the app forward; those ask once per app in each task, in every mode. Needs Accessibility and Screen Recording.</p>
           </li>
           <li class="card" data-reveal>
             <svg class="card-ico" aria-hidden="true"><use href="#i-skill"/></svg>
@@ -369,7 +369,7 @@ Test Suite 'CSVExportTests' started
           <li class="card" data-reveal>
             <svg class="card-ico" aria-hidden="true"><use href="#i-replay"/></svg>
             <h3>Prompt reuse</h3>
-            <p>Later prompts are read in <strong>under 0.5 s</strong>, instead of 2.6 s for the first (earlier headless run).</p>
+            <p>Later prompts in a chat are read in <strong>under 0.5 s</strong>, against 1.1–2.6 s for the first (earlier headless run).</p>
           </li>
         </ul>
         <p class="footnote" id="speed-note">* Benchmarked on my own Mac (M5 Pro, 48 GB), Qwen4-35B-A3B 4-bit MLX; yours will vary. MTP: in the app (test build, tool chats, thinking on), two chats per setting; the earlier headless run was a 3-round chat run twice. N-gram: a single live tool task in the app. Prompt reuse: the headless run.</p>
@@ -463,7 +463,7 @@ Test Suite 'CSVExportTests' started
         </div>
         <!-- Footnotes sit right under the numbers, so on a phone they are not four cards away. -->
         <div class="models-notes">
-          <p class="footnote" id="models-note">† <strong>est.</strong> = my measured M5 Pro numbers, scaled by your chip’s memory bandwidth and rounded down; not measured on that Mac. <span class="nw">3-bit</span> models are not yet tested in tsudo, and a smaller quant can lower answer quality. Speed varies with the prompt, other apps and heat. These are my picks, not the app’s: its Add Model Guide suggests, for example, Gemma 12B or DeepSeek 14B on 24 GB and Qwen3.8 27B on 32 GB.</p>
+          <p class="footnote" id="models-note">† <strong>est.</strong> = my measured M5 Pro numbers, scaled by your chip’s memory bandwidth and rounded down; not measured on that Mac. <span class="nw">3-bit</span> models are not yet tested in tsudo, and a smaller quant can lower answer quality. Speed varies with the prompt, other apps and heat. These are my picks, not the app’s: its Add Model Guide suggests, for example, Gemma 12B or a DeepSeek 14B distill on 24 GB (not tested with tools) and Qwen3.8 27B on 32 GB.</p>
           <p class="footnote" id="models-bench-note">* Benchmarked on my own Mac (M5 Pro, 48 GB), Qwen4-35B-A3B 4-bit MLX, in the app (tool chats); yours will vary.</p>
         </div>
 
@@ -471,7 +471,7 @@ Test Suite 'CSVExportTests' started
           <li class="card" data-reveal>
             <svg class="card-ico" aria-hidden="true"><use href="#i-download"/></svg>
             <h3>GGUF + MLX</h3>
-            <p>Runs GGUF models through llama.cpp, and MLX models. No model is bundled — nothing downloads until you click Download.</p>
+            <p>Runs GGUF models through llama.cpp, and MLX models. No model is bundled, and no model downloads until you click Download.</p>
           </li>
           <li class="card" data-reveal>
             <svg class="card-ico" aria-hidden="true"><use href="#i-terminal"/></svg>
@@ -481,7 +481,7 @@ Test Suite 'CSVExportTests' started
           <li class="card" data-reveal>
             <svg class="card-ico" aria-hidden="true"><use href="#i-shield"/></svg>
             <h3>Same tools, same checks</h3>
-            <p>Same tools and safety checks, whichever model you run. Answers still depend on the model you pick.</p>
+            <p>Same tools and safety checks, whichever model you run. Answers, and whether it can see images, depend on the model you pick.</p>
           </li>
           <li class="card" data-reveal>
             <svg class="card-ico" aria-hidden="true"><use href="#i-chip"/></svg>
@@ -499,7 +499,7 @@ Test Suite 'CSVExportTests' started
           <p class="eyebrow"><span>04</span>Privacy</p>
           <h2 id="privacy-title" data-split>Yours.</h2>
           <p class="lede" data-reveal>The model runs on your Mac. No account. No analytics — nothing is sent to the developer: no prompts, workspace contents, browser contents or tracking IDs.</p>
-          <p class="fine" data-reveal>Offline mode limits tsudo’s own network use; it isn’t a sandbox for your other apps. Websites and connectors you choose to use do go online.</p>
+          <p class="fine" data-reveal>Offline mode limits tsudo’s own network use; it isn’t a sandbox for your other apps. Websites, connectors and programs a chat uses go online unless you pick Offline.</p>
         </header>
         <div class="split-card" data-reveal>
           <div class="privacy-card edge">
@@ -511,12 +511,12 @@ Test Suite 'CSVExportTests' started
               <div><dt><svg aria-hidden="true"><use href="#i-chip"/></svg>Model</dt><dd><span class="ok">Runs on this Mac</span></dd></div>
               <div><dt><svg aria-hidden="true"><use href="#i-lock"/></svg>Account</dt><dd><span class="ok">None needed</span></dd></div>
               <div><dt><svg aria-hidden="true"><use href="#i-shield"/></svg>Analytics</dt><dd><span class="ok">None</span></dd></div>
-              <div><dt><svg aria-hidden="true"><use href="#i-download"/></svg>Model downloads</dt><dd>Only when you click Download</dd></div>
+              <div><dt><svg aria-hidden="true"><use href="#i-download"/></svg>Model downloads</dt><dd>Only when you start one</dd></div>
               <div><dt><svg aria-hidden="true"><use href="#i-plug"/></svg>Connectors</dt><dd>Ask before each call, unless you trust read-only labels</dd></div>
               <div><dt><svg aria-hidden="true"><use href="#i-file"/></svg>Diagnostics</dt><dd>Redacted export · never uploaded automatically</dd></div>
             </dl>
             <div class="pc-net">
-              <span class="pc-net-label">Network mode</span>
+              <span class="pc-net-label">Network: Normal, or</span>
               <span class="seg" aria-hidden="true"><span class="is-on"><svg><use href="#i-offline"/></svg>Offline</span><span>Allowed domains</span></span>
             </div>
           </div>
@@ -573,7 +573,7 @@ Test Suite 'CSVExportTests' started
           <li class="card" data-reveal>
             <svg class="card-ico" aria-hidden="true"><use href="#i-revert"/></svg>
             <h3>Diffs &amp; exact Revert</h3>
-            <p>Every edit shows as a diff, and Revert puts the file back exactly.</p>
+            <p>Every file edit shows as a diff, and Revert puts the file back exactly, as long as it hasn’t changed since.</p>
           </li>
           <li class="card" data-reveal>
             <svg class="card-ico" aria-hidden="true"><use href="#i-stop"/></svg>
@@ -594,13 +594,13 @@ Test Suite 'CSVExportTests' started
       <div class="wrap">
         <header class="feature-head">
           <p class="eyebrow"><span>06</span>Agents</p>
-          <h2 id="agents-title" data-split>A team of agents. <em>With checks.</em></h2>
-          <p class="lede" data-reveal>Split big jobs into Manager, Worker and Fresh Reviewer threads, send read-only helpers to investigate, save the workflows you repeat — and give Goal mode an outcome to work toward.</p>
+          <h2 id="agents-title" data-split>Helpers and goals. <em>With checks.</em></h2>
+          <p class="lede" data-reveal>Let the model send read-only helpers to investigate, save the workflows you repeat — and give Goal mode an outcome, constraints and checks to work toward.</p>
         </header>
 
         <div class="stage stage-agents" data-tilt>
           <div class="tilt">
-            <div class="board" role="img" aria-label="Goal mode with an outcome, constraints and checks, feeding Manager, Worker and Fresh Reviewer threads, with two read-only helper agents and a saved workflow.">
+            <div class="board" role="img" aria-label="Goal mode with an outcome, constraints and checks, held by one chat that works toward it, with a read-only helper reporting back, the goal’s checks passing, and a saved workflow.">
               <div class="goal edge">
                 <p class="goal-kicker"><svg><use href="#i-target"/></svg>Goal mode</p>
                 <div class="goal-grid">
@@ -611,27 +611,26 @@ Test Suite 'CSVExportTests' started
               </div>
               <div class="threads">
                 <div class="thread">
-                  <p class="th-role"><i class="r-m"></i>Manager</p>
-                  <p class="th-task">Splits the goal into tasks</p>
+                  <p class="th-role"><i class="r-m"></i>Your chat</p>
+                  <p class="th-task">Works toward the goal</p>
                   <p class="th-line">1 · Find where names are encoded</p>
-                  <p class="th-line">2 · Fix the writer</p>
+                  <p class="th-line">2 · <code>CSVWriter.swift</code> <ins>+1</ins> <del>−2</del></p>
                   <p class="th-line">3 · Run the export tests</p>
                 </div>
                 <div class="thread">
-                  <p class="th-role"><i class="r-w"></i>Worker</p>
-                  <p class="th-task">Edits and runs the tests</p>
-                  <p class="th-line"><code>CSVWriter.swift</code> <ins>+1</ins> <del>−2</del></p>
-                  <p class="th-line t-ok">12 tests, 0 failures</p>
+                  <p class="th-role"><i class="r-w"></i>Helper · read-only</p>
+                  <p class="th-task">Looks, doesn’t touch</p>
+                  <p class="th-line">Reads the encoder and its tests</p>
+                  <p class="th-line t-ok">Reports back to the chat</p>
                 </div>
                 <div class="thread">
-                  <p class="th-role"><i class="r-r"></i>Fresh Reviewer</p>
-                  <p class="th-task">Reviews the diff with fresh eyes</p>
-                  <p class="th-line">Checks the change against the goal</p>
-                  <p class="th-line t-ok">Approves</p>
+                  <p class="th-role"><i class="r-r"></i>Goal checks</p>
+                  <p class="th-task">Before you mark it Complete</p>
+                  <p class="th-line t-ok">12 tests, 0 failures</p>
+                  <p class="th-line t-ok">Public API unchanged</p>
                 </div>
               </div>
               <div class="board-foot">
-                <span class="mini-chip"><svg><use href="#i-helpers"/></svg>Helper · read docs <small>read-only</small></span>
                 <span class="mini-chip"><svg><use href="#i-helpers"/></svg>Helper · scan tests <small>read-only</small></span>
                 <span class="mini-chip mini-chip-flow"><svg><use href="#i-flow"/></svg>Workflow · Weekly report</span>
               </div>
@@ -641,9 +640,9 @@ Test Suite 'CSVExportTests' started
 
         <ul class="cards cards-4">
           <li class="card" data-reveal>
-            <svg class="card-ico" aria-hidden="true"><use href="#i-helpers"/></svg>
-            <h3>Role threads</h3>
-            <p>Manager, Worker and Fresh Reviewer threads for work that deserves a second look.</p>
+            <svg class="card-ico" aria-hidden="true"><use href="#i-shield"/></svg>
+            <h3>No extra permission</h3>
+            <p>Helpers only read, and Goal mode never grants a chat more access than you gave it.</p>
           </li>
           <li class="card" data-reveal>
             <svg class="card-ico" aria-hidden="true"><use href="#i-globe"/></svg>
@@ -853,7 +852,7 @@ Test Suite 'CSVExportTests' started
             </div>
             <dl class="pc-rows">
               <div><dt><svg aria-hidden="true"><use href="#i-chip"/></svg>Runs on</dt><dd><span class="ok">Your Mac, your model</span></dd></div>
-              <div><dt><svg aria-hidden="true"><use href="#i-lock"/></svg>Price</dt><dd><span class="ok">Free public beta</span></dd></div>
+              <div><dt><svg aria-hidden="true"><use href="#i-lock"/></svg>Price</dt><dd><span class="ok">Free · public beta coming soon</span></dd></div>
               <div><dt><svg aria-hidden="true"><use href="#i-shield"/></svg>Account</dt><dd>None needed</dd></div>
               <div><dt><svg aria-hidden="true"><use href="#i-plug"/></svg>Questions</dt><dd><a href="mailto:support@tsudo.dev">support@tsudo.dev</a></dd></div>
               <div><dt><svg aria-hidden="true"><use href="#i-file"/></svg>Suggestions</dt><dd><a href="https://github.com/finnsrnmarx-cloud/tsudo/issues/new" rel="noopener">GitHub issues</a></dd></div>
@@ -882,7 +881,7 @@ Test Suite 'CSVExportTests' started
           <article class="post edge" data-reveal aria-labelledby="post-help">
             <p class="post-meta"><time datetime="2026-12-05">December 5, 2026</time><span class="post-tag">Windows · Volunteers</span></p>
             <h3 class="post-title" id="post-help">Windows support is in development. Volunteers welcome.</h3>
-            <p class="post-body">tsudo runs on Apple silicon Macs today, and Windows support is in development. It’s been a one-person project since January, and I’m open to volunteers who are interested in helping with testing, design, code or ideas. Email <a href="mailto:support@tsudo.dev">support@tsudo.dev</a>.</p>
+            <p class="post-body">tsudo is built for Apple silicon Macs with macOS 26 or newer, and Windows support is in development. It’s been a one-person project since January, and I’m open to volunteers who are interested in helping with testing, design, code or ideas. Email <a href="mailto:support@tsudo.dev">support@tsudo.dev</a>.</p>
             <p class="post-links"><a href="mailto:support@tsudo.dev?subject=Volunteering%20for%20tsudo">Volunteer by email</a><a href="https://github.com/finnsrnmarx-cloud/tsudo/issues/new" rel="noopener">Suggest something</a></p>
           </article>
         </div>
@@ -902,7 +901,7 @@ Test Suite 'CSVExportTests' started
           </details>
           <details class="qa" data-reveal>
             <summary><span>Is it free?</span><svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
-            <div class="qa-body"><p>Yes. tsudo is a free public beta (version 0.5.0-beta.1) with no account to create. It’s made by one person, Finn, a UCLA student, who wants it to be used and to hear what people would change. <a href="#about">More about why it’s free</a>.</p></div>
+            <div class="qa-body"><p>Yes. tsudo will be a free public beta (version 0.5.0-beta.1), coming soon, with no account to create. It’s made by one person, Finn, a UCLA student, who wants it to be used and to hear what people would change. <a href="#about">More about why it’s free</a>.</p></div>
           </details>
           <details class="qa" data-reveal>
             <summary><span>Which models does it run?</span><svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
@@ -914,8 +913,8 @@ Test Suite 'CSVExportTests' started
           <details class="qa" data-reveal>
             <summary><span>What stays private?</span><svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
             <div class="qa-body">
-              <p>The model runs on your Mac. Chats and files leave it only when a chat sends them to a website, connector or program you allowed. There are no analytics, and nothing is sent to the developer — no prompts, workspace contents, browser contents or tracking IDs.</p>
-              <p>Model downloads happen only when you start them. Connectors ask before each call, unless you choose to trust a connector’s read-only labels, and after a connector call tsudo may fetch up to four image, audio or video links from its result. Diagnostics are never uploaded automatically.</p>
+              <p>The model runs on your Mac. Chats and files leave it only when a chat you’ve given access sends them to a website, connector or program. There are no analytics, and nothing is sent to the developer — no prompts, workspace contents, browser contents or tracking IDs.</p>
+              <p>Model downloads happen only when you start them. Connectors ask before each call, unless you choose to trust a connector’s read-only labels, and after a connector call tsudo may fetch up to four image, audio or video links from its result (public https links only, within your network mode). Pages opened from your workspace may load libraries from cdnjs, jsDelivr or unpkg and fonts from Google Fonts. Diagnostics are never uploaded automatically.</p>
             </div>
           </details>
           <details class="qa" data-reveal>
@@ -927,11 +926,11 @@ Test Suite 'CSVExportTests' started
           </details>
           <details class="qa" data-reveal>
             <summary><span>Will it do things without asking?</span><svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
-            <div class="qa-body"><p>Only as much as you allow. Each chat has an Access mode — “Ask for new access”, “Always ask” or “Full Access”. The built-in browser asks before it presses a pay, buy or checkout button (it goes by the button’s label, so one that pays under another name won’t ask), connectors ask before each call unless you trust their read-only labels, and Emergency Stop halts a run.</p></div>
+            <div class="qa-body"><p>Only as much as you allow. Each chat has an Access mode — “Ask for new access”, “Always ask” or “Full Access”. The built-in browser asks every time, even in Full Access, before it presses a control labelled like pay, buy or checkout (it goes by the label, so it can miss one that pays under another name), connectors ask before each call unless you trust their read-only labels, and Emergency Stop halts a run.</p></div>
           </details>
           <details class="qa" data-reveal>
             <summary><span>Does it work offline?</span><svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
-            <div class="qa-body"><p>Yes, once a model is downloaded. Offline mode limits tsudo’s own network use, and an Allowed-domains mode keeps it to the sites you list. Neither is a sandbox for your other apps.</p></div>
+            <div class="qa-body"><p>Yes, once a model is downloaded: chats, files and edits keep working. Offline mode limits tsudo’s own network use, and an Allowed-domains mode keeps it to the sites you list. In both, chats can’t run commands or use Mac apps, and neither is a sandbox for your other apps.</p></div>
           </details>
           <details class="qa" data-reveal>
             <summary><span>How do I get help or ask a question?</span><svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
@@ -948,7 +947,7 @@ Test Suite 'CSVExportTests' started
           <div class="dl-aurora" aria-hidden="true"></div>
           <img class="dl-icon" src="assets/brand/app-icon-256.png" width="128" height="128" alt="The tsudo app icon: a lavender <ツ> on a dark tile" loading="lazy" decoding="async">
           <h2 id="download-title" data-split>The public beta is almost here.</h2>
-          <p class="dl-sub">Free for Apple silicon Macs with macOS 26 or newer. No account. Pick a model inside the app — nothing downloads until you click.</p>
+          <p class="dl-sub">Free for Apple silicon Macs with macOS 26 or newer. No account. Pick a model inside the app; it downloads only when you click Download.</p>
           <!-- TODO: once the first DMG is published, link this to https://github.com/finnsrnmarx-cloud/tsudo/releases/latest (the release session says when). -->
           <span class="btn btn-primary btn-lg" role="button" aria-disabled="true" data-todo="download-url">Coming soon</span>
           <p class="dl-meta">Version 0.5.0-beta.1 · Apple silicon · macOS 26+ · Windows in development</p>
