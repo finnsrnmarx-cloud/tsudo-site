@@ -289,7 +289,7 @@ Test Suite 'CSVExportTests' started
           <li class="card" data-reveal>
             <svg class="card-ico" aria-hidden="true"><use href="#i-file"/></svg>
             <h3>Files &amp; diffs</h3>
-            <p>Works in a folder you choose, or a private folder per chat. Every change shows as a diff, and an edit can be reverted exactly.</p>
+            <p>Works in a folder you choose; chats without one share Local Chat’s folder. Every change shows as a diff, and an edit can be reverted exactly.</p>
           </li>
           <li class="card" data-reveal>
             <svg class="card-ico" aria-hidden="true"><use href="#i-terminal"/></svg>
@@ -299,12 +299,12 @@ Test Suite 'CSVExportTests' started
           <li class="card" data-reveal>
             <svg class="card-ico" aria-hidden="true"><use href="#i-globe"/></svg>
             <h3>Built-in browser</h3>
-            <p>Opens your pages and the sites you allow. Always asks before a step that could pay.</p>
+            <p>Opens your pages and the sites you allow. Asks before it presses a pay, buy or checkout button. It goes by the button’s label, so check what you allow.</p>
           </li>
           <li class="card" data-reveal>
             <svg class="card-ico" aria-hidden="true"><use href="#i-apps"/></svg>
             <h3>Mac apps <span class="tag">experimental</span></h3>
-            <p>Uses the Mac apps you allow, in the background, with your permission. Needs Accessibility and Screen Recording.</p>
+            <p>Uses the Mac apps you allow, with your permission. Some steps move your pointer and bring the app forward; it asks once per app in each task. Needs Accessibility and Screen Recording.</p>
           </li>
           <li class="card" data-reveal>
             <svg class="card-ico" aria-hidden="true"><use href="#i-skill"/></svg>
@@ -314,7 +314,7 @@ Test Suite 'CSVExportTests' started
           <li class="card" data-reveal>
             <svg class="card-ico" aria-hidden="true"><use href="#i-plug"/></svg>
             <h3>Connectors</h3>
-            <p>Online connectors (MCP) that ask before each call.</p>
+            <p>Online connectors (MCP) that ask before each call, unless you choose to trust a connector’s read-only labels.</p>
           </li>
         </ul>
       </div>
@@ -390,7 +390,7 @@ Test Suite 'CSVExportTests' started
         <div class="stage stage-models" data-tilt>
           <div class="tilt">
             <div class="tiers-head" data-reveal>
-              <p class="tiers-kicker">Smaller Mac? Pick a smaller model or a <span class="nw">3-bit</span> version, with some loss of quality.</p>
+              <p class="tiers-kicker">Smaller Mac? Here’s what I’d try: a smaller model or a <span class="nw">3-bit</span> version, with some loss of quality. The app’s Add Model Guide makes its own suggestions for your Mac.</p>
               <p class="tiers-legend"><abbr class="est" title="estimate">est.</abbr> estimate, not measured on that Mac<a href="#models-note" class="fn-ref" aria-label="How the estimates work">†</a></p>
             </div>
             <ul class="tiers">
@@ -463,7 +463,7 @@ Test Suite 'CSVExportTests' started
         </div>
         <!-- Footnotes sit right under the numbers, so on a phone they are not four cards away. -->
         <div class="models-notes">
-          <p class="footnote" id="models-note">† <strong>est.</strong> = my measured M5 Pro numbers, scaled by your chip’s memory bandwidth and rounded down; not measured on that Mac. <span class="nw">3-bit</span> models are not yet tested in tsudo, and a smaller quant can lower answer quality. Speed varies with the prompt, other apps and heat.</p>
+          <p class="footnote" id="models-note">† <strong>est.</strong> = my measured M5 Pro numbers, scaled by your chip’s memory bandwidth and rounded down; not measured on that Mac. <span class="nw">3-bit</span> models are not yet tested in tsudo, and a smaller quant can lower answer quality. Speed varies with the prompt, other apps and heat. These are my picks, not the app’s: its Add Model Guide suggests, for example, Gemma 12B or DeepSeek 14B on 24 GB and Qwen3.8 27B on 32 GB.</p>
           <p class="footnote" id="models-bench-note">* Benchmarked on my own Mac (M5 Pro, 48 GB), Qwen4-35B-A3B 4-bit MLX, in the app (tool chats); yours will vary.</p>
         </div>
 
@@ -512,7 +512,7 @@ Test Suite 'CSVExportTests' started
               <div><dt><svg aria-hidden="true"><use href="#i-lock"/></svg>Account</dt><dd><span class="ok">None needed</span></dd></div>
               <div><dt><svg aria-hidden="true"><use href="#i-shield"/></svg>Analytics</dt><dd><span class="ok">None</span></dd></div>
               <div><dt><svg aria-hidden="true"><use href="#i-download"/></svg>Model downloads</dt><dd>Only when you click Download</dd></div>
-              <div><dt><svg aria-hidden="true"><use href="#i-plug"/></svg>Connectors</dt><dd>Ask before every call</dd></div>
+              <div><dt><svg aria-hidden="true"><use href="#i-plug"/></svg>Connectors</dt><dd>Ask before each call, unless you trust read-only labels</dd></div>
               <div><dt><svg aria-hidden="true"><use href="#i-file"/></svg>Diagnostics</dt><dd>Redacted export · never uploaded automatically</dd></div>
             </dl>
             <div class="pc-net">
@@ -914,8 +914,8 @@ Test Suite 'CSVExportTests' started
           <details class="qa" data-reveal>
             <summary><span>What stays private?</span><svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
             <div class="qa-body">
-              <p>The model runs on your Mac, so your chats and files stay on your Mac. There are no analytics, and nothing is sent to the developer — no prompts, workspace contents, browser contents or tracking IDs.</p>
-              <p>Downloads happen only when you start them. Connectors ask before every call, and diagnostics are never uploaded automatically. Websites and connectors you choose to use do go online.</p>
+              <p>The model runs on your Mac. Chats and files leave it only when a chat sends them to a website, connector or program you allowed. There are no analytics, and nothing is sent to the developer — no prompts, workspace contents, browser contents or tracking IDs.</p>
+              <p>Model downloads happen only when you start them. Connectors ask before each call, unless you choose to trust a connector’s read-only labels, and after a connector call tsudo may fetch up to four image, audio or video links from its result. Diagnostics are never uploaded automatically.</p>
             </div>
           </details>
           <details class="qa" data-reveal>
@@ -927,7 +927,7 @@ Test Suite 'CSVExportTests' started
           </details>
           <details class="qa" data-reveal>
             <summary><span>Will it do things without asking?</span><svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
-            <div class="qa-body"><p>Only as much as you allow. Each chat has an Access mode — “Ask for new access”, “Always ask” or “Full Access”. The built-in browser always asks before a step that could pay, connectors ask before each call, and Emergency Stop halts a run.</p></div>
+            <div class="qa-body"><p>Only as much as you allow. Each chat has an Access mode — “Ask for new access”, “Always ask” or “Full Access”. The built-in browser asks before it presses a pay, buy or checkout button (it goes by the button’s label, so one that pays under another name won’t ask), connectors ask before each call unless you trust their read-only labels, and Emergency Stop halts a run.</p></div>
           </details>
           <details class="qa" data-reveal>
             <summary><span>Does it work offline?</span><svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
