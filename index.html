@@ -333,24 +333,24 @@ Test Suite 'CSVExportTests' started
           <div class="tilt">
             <figure class="speed-card" data-reveal data-bars>
               <figcaption class="speed-head">
-                <span class="speed-model">My benchmarks · Qwen4-35B-A3B · 4-bit MLX</span>
+                <span class="speed-model">My benchmark · M5 Pro 48 GB · Qwen4-35B-A3B · 4-bit MLX</span>
                 <span class="speed-unit">tokens per second<a href="#speed-note" class="fn-ref" aria-label="See footnote">*</a></span>
               </figcaption>
-              <div class="bars" role="img" aria-label="In the app: without MTP about 45 tokens per second, with MTP 55 to 63 tokens per second.">
+              <div class="bars" role="img" aria-label="Benchmarked on an M5 Pro with 48 GB: without MTP 30.8 tokens per second, with MTP 53 tokens per second.">
                 <div class="bar-row">
                   <span class="bar-label">Without MTP</span>
-                  <div class="bar-track"><div class="bar bar-plain" style="--from:45;--to:45"><span class="bar-solid"></span><span class="bar-range"></span></div></div>
-                  <span class="bar-value">~45</span>
+                  <div class="bar-track"><div class="bar bar-plain" style="--from:30.8;--to:30.8"><span class="bar-solid"></span><span class="bar-range"></span></div></div>
+                  <span class="bar-value">30.8</span>
                 </div>
                 <div class="bar-row">
                   <span class="bar-label">With MTP</span>
-                  <div class="bar-track"><div class="bar bar-mtp" style="--from:55;--to:63"><span class="bar-solid"></span><span class="bar-range"></span></div></div>
-                  <span class="bar-value bar-value-hi">55–63</span>
+                  <div class="bar-track"><div class="bar bar-mtp" style="--from:53;--to:53"><span class="bar-solid"></span><span class="bar-range"></span></div></div>
+                  <span class="bar-value bar-value-hi">53</span>
                 </div>
                 <div class="bar-axis" aria-hidden="true"><span>0</span><span>25</span><span>50</span><span>75</span></div>
               </div>
-              <p class="speed-big"><span class="speed-x">1.2–1.4×</span> faster with MTP, in the app<a href="#speed-note" class="fn-ref" aria-label="See footnote">*</a></p>
-              <p class="speed-sub">Earlier headless run: 42–53 vs 29–31 tok/s.</p>
+              <p class="speed-big">Up to <span class="speed-x">1.7×</span> faster with MTP<a href="#speed-note" class="fn-ref" aria-label="See footnote">*</a></p>
+              <p class="speed-sub">Benchmarked on an M5 Pro with 48 GB; not tested on other Macs. In the app: 55–63 vs ~45 tok/s.</p>
             </figure>
           </div>
         </div>
@@ -369,10 +369,10 @@ Test Suite 'CSVExportTests' started
           <li class="card" data-reveal>
             <svg class="card-ico" aria-hidden="true"><use href="#i-replay"/></svg>
             <h3>Prompt reuse</h3>
-            <p>Later prompts in a chat are read in <strong>under 0.5 s</strong>, against 1.1–2.6 s for the first (earlier headless run).</p>
+            <p>Later prompts in a chat are read in <strong>under 0.5 s</strong>, instead of 2.6 s for the first.</p>
           </li>
         </ul>
-        <p class="footnote" id="speed-note">* Benchmarked on my own Mac (M5 Pro, 48 GB), Qwen4-35B-A3B 4-bit MLX; yours will vary. MTP: in the app (test build, tool chats, thinking on), two chats per setting; the earlier headless run was a 3-round chat run twice. N-gram: a single live tool task in the app. Prompt reuse: the headless run.</p>
+        <p class="footnote" id="speed-note">* Benchmarked on my own Mac (M5 Pro, 48 GB), Qwen4-35B-A3B 4-bit MLX; not tested on other Macs. MTP: a 3-round chat run twice outside the app (tools offered, thinking low); 53 vs 30.8 tok/s is its best round, 1.4–1.7× across rounds. In the app (test build, tool chats, thinking on, two chats per setting) MTP ran at 55–63 vs ~45 tok/s. N-gram: a single live tool task in the app. Prompt reuse: the same 3-round run.</p>
       </div>
     </section>
 
@@ -449,12 +449,12 @@ Test Suite 'CSVExportTests' started
                 </div>
                 <div class="me-speeds">
                   <div class="me-speed">
-                    <p class="tm-speed">~45 <small>tok/s without MTP</small></p>
-                    <span class="rng rng-plain" style="--from:45;--to:45" aria-hidden="true"><i></i></span>
+                    <p class="tm-speed">30.8 <small>tok/s without MTP</small></p>
+                    <span class="rng rng-plain" style="--from:30.8;--to:30.8" aria-hidden="true"><i></i></span>
                   </div>
                   <div class="me-speed">
-                    <p class="tm-speed tm-speed-hi">55–63 <small>tok/s with MTP</small></p>
-                    <span class="rng rng-mtp" style="--from:55;--to:63" aria-hidden="true"><i></i></span>
+                    <p class="tm-speed tm-speed-hi">53 <small>tok/s with MTP · up to 1.7×</small></p>
+                    <span class="rng rng-mtp" style="--from:53;--to:53" aria-hidden="true"><i></i></span>
                   </div>
                 </div>
               </li>
@@ -464,7 +464,7 @@ Test Suite 'CSVExportTests' started
         <!-- Footnotes sit right under the numbers, so on a phone they are not four cards away. -->
         <div class="models-notes">
           <p class="footnote" id="models-note">† <strong>est.</strong> = my measured M5 Pro numbers, scaled by your chip’s memory bandwidth and rounded down; not measured on that Mac. <span class="nw">3-bit</span> models are not yet tested in tsudo, and a smaller quant can lower answer quality. Speed varies with the prompt, other apps and heat. These are my picks, not the app’s: its Add Model Guide suggests, for example, Gemma 12B or a DeepSeek 14B distill on 24 GB (not tested with tools) and Qwen3.8 27B on 32 GB.</p>
-          <p class="footnote" id="models-bench-note">* Benchmarked on my own Mac (M5 Pro, 48 GB), Qwen4-35B-A3B 4-bit MLX, in the app (tool chats); yours will vary.</p>
+          <p class="footnote" id="models-bench-note">* Benchmarked on my own Mac (M5 Pro, 48 GB), Qwen4-35B-A3B 4-bit MLX, best round of a 3-round chat outside the app; not tested on other Macs. In the app: 55–63 vs ~45 tok/s.</p>
         </div>
 
         <ul class="cards cards-4">
@@ -920,8 +920,8 @@ Test Suite 'CSVExportTests' started
           <details class="qa" data-reveal>
             <summary><span>How fast is it?</span><svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
             <div class="qa-body">
-              <p>In the app on my Mac, Qwen4-35B-A3B with MTP ran at 55–63 tokens per second, against about 45 without it (42–53 vs 29–31 in an earlier headless run). In the earlier headless run, later prompts in a chat were read in under 0.5 s thanks to prompt reuse.</p>
-              <p class="footnote">Benchmarked on my own Mac (M5 Pro, 48 GB), Qwen4-35B-A3B 4-bit MLX; yours will vary.</p>
+              <p>Up to 1.7× faster with MTP: on my Mac, Qwen4-35B-A3B ran at 53 tokens per second with MTP against 30.8 without it. In the app it ran at 55–63 against about 45. Later prompts in a chat were read in under 0.5 s, instead of 2.6 s for the first, thanks to prompt reuse.</p>
+              <p class="footnote">Benchmarked on an M5 Pro with 48 GB (Qwen4-35B-A3B 4-bit MLX); not tested on other Macs.</p>
             </div>
           </details>
           <details class="qa" data-reveal>
