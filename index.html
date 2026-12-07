@@ -115,7 +115,7 @@
         <div class="hero-mark" aria-hidden="true" data-mark>
           <svg><use href="#tsu-glyph"/></svg>
         </div>
-        <p class="eyebrow-chip hero-seq" style="--d:0"><span class="pulse" aria-hidden="true"></span><a class="chip-link" href="#updates">New beta is out · 0.5.0 beta 3 <span aria-hidden="true">→</span></a></p>
+        <p class="eyebrow-chip hero-seq" style="--d:0"><span class="pulse" aria-hidden="true"></span><a class="chip-link" href="#updates">New beta is out · 0.5.0 beta 4 <span aria-hidden="true">→</span></a></p>
         <h1 class="hero-title" id="hero-title" data-split>Not just a chat.<br> A harness for <em>anything.</em></h1>
         <p class="hero-sub hero-seq" style="--d:1">tsudo runs the model you choose on your own Mac and does real work in your files, terminal and browser — asking before risky steps.</p>
         <div class="hero-ctas hero-seq" style="--d:2">
@@ -445,7 +445,7 @@ Test Suite 'CSVExportTests' started
                 </div>
                 <div class="tm">
                   <p class="tm-name">Qwen4-35B-A3B</p>
-                  <p class="tm-q"><span>4-bit</span><span>MLX</span></p>
+                  <p class="tm-q"><span>4-bit</span><span>MLX</span><span>text only</span></p>
                 </div>
                 <div class="me-speeds">
                   <div class="me-speed">
@@ -481,12 +481,12 @@ Test Suite 'CSVExportTests' started
           <li class="card" data-reveal>
             <svg class="card-ico" aria-hidden="true"><use href="#i-shield"/></svg>
             <h3>Same tools, same checks</h3>
-            <p>Same tools and safety checks, whichever model you run. Answers, and whether it can see images, depend on the model you pick.</p>
+            <p>Same tools and safety checks, whichever model you run. Answers depend on the model. One that can’t see can use an optional image reader, a separate download, that describes pictures you attach and Mac app windows. It isn’t tested in the app yet, and what it says may be wrong.</p>
           </li>
           <li class="card" data-reveal>
             <svg class="card-ico" aria-hidden="true"><use href="#i-chip"/></svg>
-            <h3>Memory check first</h3>
-            <p>tsudo checks your free memory before it loads a model. For a bigger model, close heavy apps first.</p>
+            <h3>A size for your Mac</h3>
+            <p>tsudo suggests a size for your Mac and shows a memory estimate. By default it loads the model you pick, and one that’s too big can make your Mac slow; Settings › Memory can make it refuse instead.</p>
           </li>
         </ul>
       </div>
@@ -872,17 +872,23 @@ Test Suite 'CSVExportTests' started
           <p class="lede" data-reveal>Short notes on where tsudo is. Building it since January 2026.</p>
         </header>
         <div class="posts">
+          <article class="post edge" data-reveal aria-labelledby="post-beta4">
+            <p class="post-meta"><time datetime="2026-12-07">December 7, 2026</time><span class="post-tag">Release</span></p>
+            <h3 class="post-title" id="post-beta4">Beta 4: an image add-on for Qwen4 GGUF, and an image reader for models that can’t see.</h3>
+            <p class="post-body">Version 0.5.0 beta 4 is out. A one-file Qwen4 GGUF can now read pictures and screenshots with a 0.9 GB image add-on: “Get image add-on” is in the model panel, nothing downloads until you press Download, and then you load the model again. So far that has been tried only outside the app. For a model that can’t see, such as Qwen4 on MLX, Settings › Model can keep an image reader beside it: Qwen3.5 2B or 4B, a separate 1.95 GB or 3.4 GB download that stays loaded and uses memory. It tells the model in words what’s in pictures you attach and, when needed, in a Mac app’s window. It isn’t tested in the app yet, and what it says may be wrong. GGUF models that come in several files now load as one model, including the <span class="nw">2-bit</span> and <span class="nw">1.5-bit</span> versions of Qwen4: they’re still the 35B model, over 20 GB to download, and have only been run on a 48 GB Mac. Helpers on the chat’s own model now run with Qwen4, including with MTP on, and K2 Horizon has its own adapter for its tool format; neither is tested in the app yet.</p>
+            <p class="post-links"><a href="https://github.com/finnsrnmarx-cloud/tsudo/releases/tag/v0.5.0-beta.4" rel="noopener">Download beta 4</a><a href="https://github.com/finnsrnmarx-cloud/tsudo/issues/new" rel="noopener">Suggest something</a></p>
+          </article>
           <article class="post edge" data-reveal aria-labelledby="post-beta3">
             <p class="post-meta"><time datetime="2026-12-06">December 6, 2026</time><span class="post-tag">Release</span></p>
             <h3 class="post-title" id="post-beta3">Beta 3: Qwen4 as a GGUF, with its own MTP.</h3>
             <p class="post-body">Version 0.5.0 beta 3 is out. GGUF versions of Qwen4 now load, on llama.cpp b13041. A GGUF that carries its own MTP layers can now draft with them: with a community Qwen4 35B-A3B GGUF on my M5 Pro with 48 GB, it ran at 70–78 tokens per second instead of 55–58. That’s one measurement on one model, and Native MTP is experimental. tsudo also no longer refuses to load a model that may not fit: it still suggests a size, but a model that’s too big can make your Mac slow, and Settings › Memory turns the old check back on. GGUFs from Hugging Face are now named after their repository and file, and gated models say they’re gated.</p>
-            <p class="post-links"><a href="https://github.com/finnsrnmarx-cloud/tsudo/releases/latest" rel="noopener">Download beta 3</a><a href="https://github.com/finnsrnmarx-cloud/tsudo/issues/new" rel="noopener">Suggest something</a></p>
+            <p class="post-links"><a href="https://github.com/finnsrnmarx-cloud/tsudo/releases/tag/v0.5.0-beta.3" rel="noopener">Beta 3 release</a><a href="https://github.com/finnsrnmarx-cloud/tsudo/issues/new" rel="noopener">Suggest something</a></p>
           </article>
           <article class="post edge" data-reveal aria-labelledby="post-release">
             <p class="post-meta"><time datetime="2026-12-06">December 6, 2026</time><span class="post-tag">Release</span></p>
             <h3 class="post-title" id="post-release">tsudo’s first public beta is out.</h3>
             <p class="post-body">Version 0.5.0 beta 2 is out for Apple silicon Macs with macOS 26 or newer. It’s free and needs no account; the release page has the download and its SHA-256 checksum. Try it and tell me what you’d change: <a href="mailto:support@tsudo.dev">support@tsudo.dev</a> or a GitHub issue.</p>
-            <p class="post-links"><a href="https://github.com/finnsrnmarx-cloud/tsudo/releases/latest" rel="noopener">Download the beta</a><a href="https://github.com/finnsrnmarx-cloud/tsudo/issues/new" rel="noopener">Suggest something</a></p>
+            <p class="post-links"><a href="https://github.com/finnsrnmarx-cloud/tsudo/releases/tag/v0.5.0-beta.2" rel="noopener">Beta 2 release</a><a href="https://github.com/finnsrnmarx-cloud/tsudo/issues/new" rel="noopener">Suggest something</a></p>
           </article>
           <article class="post edge" data-reveal aria-labelledby="post-live">
             <p class="post-meta"><time datetime="2026-12-05">December 5, 2026</time><span class="post-tag">Launch</span></p>
@@ -913,7 +919,7 @@ Test Suite 'CSVExportTests' started
           </details>
           <details class="qa" data-reveal>
             <summary><span>Is it free?</span><svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
-            <div class="qa-body"><p>Yes. tsudo is a free public beta (version 0.5.0-beta.3) with no account to create. It’s made by one person, Finn, a UCLA student, who wants it to be used and to hear what people would change. <a href="#about">More about why it’s free</a>.</p></div>
+            <div class="qa-body"><p>Yes. tsudo is a free public beta (version 0.5.0-beta.4) with no account to create. It’s made by one person, Finn, a UCLA student, who wants it to be used and to hear what people would change. <a href="#about">More about why it’s free</a>.</p></div>
           </details>
           <details class="qa" data-reveal>
             <summary><span>Which models does it run?</span><svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
@@ -961,7 +967,7 @@ Test Suite 'CSVExportTests' started
           <h2 id="download-title" data-split>The public beta is here.</h2>
           <p class="dl-sub">Free for Apple silicon Macs with macOS 26 or newer. No account. Pick a model inside the app; it downloads only when you click Download.</p>
           <a class="btn btn-primary btn-lg" href="https://github.com/finnsrnmarx-cloud/tsudo/releases/latest" rel="noopener">Download for Mac</a>
-          <p class="dl-meta">Version 0.5.0-beta.3 · Apple silicon · macOS 26+ · Windows in development</p>
+          <p class="dl-meta">Version 0.5.0-beta.4 · Apple silicon · macOS 26+ · Windows in development</p>
         </div>
       </div>
     </section>
