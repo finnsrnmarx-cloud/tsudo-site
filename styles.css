@@ -602,3 +602,10 @@ code, pre, kbd { font-family: var(--mono); }
   .sbar i { transform: none !important; transition: none !important; }
   .hf-flow::after { display: none; }
 }
+
+/* ---------- download links, phone hint ---------- */
+.hero-note a, .dl-links a, .phone-note a, .qa-body a { color: var(--lav); text-decoration: none; border-bottom: 1px solid rgba(201, 182, 255, 0.35); }
+.hero-note a:hover, .dl-links a:hover, .phone-note a:hover, .qa-body a:hover { border-bottom-color: var(--lav); }
+.dl-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 22px; margin-top: 12px; font-size: 14px; }
+.phone-note { display: none; margin-top: 14px; font-size: 14px; color: var(--dim); }
+@media (hover: none) and (pointer: coarse) { .phone-note { display: block; } }
