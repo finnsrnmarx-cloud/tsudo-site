@@ -20,7 +20,7 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta property="og:image:alt" content="The tsudo logo, a lavender <ツ>, beside the word tsudo">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"tsudo","description":"The most capable agentic harness for local AI. Runs a GGUF or MLX model from Hugging Face on your own Mac and does real work in your files, terminal and browser, asking before risky steps.","applicationCategory":"DeveloperApplication","operatingSystem":"macOS 26 or newer on Apple silicon","softwareVersion":"0.5.0-beta.6","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"downloadUrl":"https://github.com/finnsrnmarx-cloud/tsudo/releases/latest","url":"https://tsudo.dev/","image":"https://tsudo.dev/assets/og.png"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"tsudo","description":"The most capable agentic harness for local AI. Runs a GGUF or MLX model from Hugging Face on your own Mac and does real work in your files, terminal and browser, asking before risky steps.","applicationCategory":"DeveloperApplication","operatingSystem":"macOS 26 or newer on Apple silicon","softwareVersion":"0.5.0-beta.7","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"downloadUrl":"https://github.com/finnsrnmarx-cloud/tsudo/releases/latest","url":"https://tsudo.dev/","image":"https://tsudo.dev/assets/og.png"}</script>
   <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
@@ -112,7 +112,7 @@
         <div class="hero-mark" aria-hidden="true" data-mark>
           <svg><use href="#tsu-glyph"/></svg>
         </div>
-        <p class="eyebrow-chip hero-seq" style="--d:0"><span class="pulse" aria-hidden="true"></span><a class="chip-link" href="#new">New beta is out · 0.5.0 beta 6 <span aria-hidden="true">→</span></a></p>
+        <p class="eyebrow-chip hero-seq" style="--d:0"><span class="pulse" aria-hidden="true"></span><a class="chip-link" href="#new">New beta is out · 0.5.0 beta 7 <span aria-hidden="true">→</span></a></p>
         <h1 class="hero-title hero-title-long" id="hero-title" data-split>The most capable agentic harness for <em>local AI.</em></h1>
         <p class="hero-sub hero-seq" style="--d:1">Bring a GGUF or MLX model from Hugging Face. tsudo runs it on your own Mac and does real work in your files, terminal and browser, asking before risky steps.</p>
         <div class="hero-ctas hero-seq" style="--d:2">
@@ -153,20 +153,20 @@
       </div>
     </section>
 
-    <!-- NEW IN BETA 6 -------------------------------------------------------->
-    <!-- Numbers: FACTS.md beta.6 entry (release notes 0.5.0-beta.6, "New in beta 6"). Each one keeps its label. -->
+    <!-- NEW IN BETA 7 (speed board since beta 6) ------------------------------>
+    <!-- Numbers: FACTS.md beta.7 entry (pictures, the three items) and beta.6 entry (speed board). Each one keeps its label. -->
     <section class="feature" id="new" aria-labelledby="new-title">
       <div class="wrap">
         <header class="feature-head">
-          <p class="eyebrow"><span>New</span>0.5.0 beta 6</p>
-          <h2 id="new-title" data-split>Up to <em>130 tokens a second.</em></h2>
-          <p class="lede" data-reveal>Qwen4-35B-A3B on MLX now starts with N-gram + MTP: it drafts up to seven words at a time from the MTP layer in its own folder, and the model still checks every word.</p>
+          <p class="eyebrow"><span>New</span>0.5.0 beta 7</p>
+          <h2 id="new-title" data-split>Pictures <em>without the wait.</em></h2>
+          <p class="lede" data-reveal>With Qwen4 on MLX, a picture in a long chat is now read on top of what the model already read. In a 53,000-token chat, reading it took 1.25 s instead of 40 s.<a href="#new-note" class="fn-ref" aria-label="See footnote">*</a></p>
         </header>
 
         <div class="speedboard">
           <figure class="sb-card sb-main edge" data-reveal>
             <figcaption class="sb-head">
-              <span class="sb-kicker">Qwen4-35B-A3B · 4-bit MLX · tokens per second</span>
+              <span class="sb-kicker">Qwen4-35B-A3B · 4-bit MLX · tokens per second · since beta 6</span>
               <span class="sb-label">My M5 Pro, 48 GB<a href="#new-note" class="fn-ref" aria-label="See footnote">*</a></span>
             </figcaption>
             <p class="sb-big sb-big-main"><span class="grad-coral">130</span> <small>tok/s on rewrites, 104 on code, with N-gram + MTP</small></p>
@@ -200,11 +200,11 @@
         </div>
 
         <ul class="also" data-reveal>
-          <li><svg aria-hidden="true"><use href="#i-image"/></svg><span><b>Qwen4 on MLX reads pictures itself</b>, through Qwen4’s own picture processing. So far: one test picture, read correctly outside the app window.</span></li>
-          <li><svg aria-hidden="true"><use href="#i-target"/></svg><span><b>The image reader</b> for models that can’t see now copies text word for word and says where things are. What it says may be wrong, and it isn’t tested in the app yet.</span></li>
-          <li><svg aria-hidden="true"><use href="#i-bolt"/></svg><span><b>Smoother window:</b> a freeze in long chats is fixed, model settings apply when you load or send, the model panel is simpler, and Liquid Glass is gone (System, Light, Dark or your own colours).</span></li>
+          <li><svg aria-hidden="true"><use href="#i-apps"/></svg><span><b>Mac apps in the background.</b> Shortcuts go through each app’s own menus, and an app that must be in front stays there until the task ends. Fast computer use (beta, off by default) adds up to 3 workers, one app each; they can’t always read an app’s display yet.</span></li>
+          <li><svg aria-hidden="true"><use href="#i-target"/></svg><span><b>Drawing in the background.</b> tsudo’s own browser can draw on a web page’s canvas with its own purple cursor, which you can watch in the Browser panel. A stroke only lands on a drawing surface, never on a button.</span></li>
+          <li><svg aria-hidden="true"><use href="#i-play"/></svg><span><b>Video and voice.</b> A video you attach becomes up to 4 frames the model can look at (not its sound). A microphone button starts macOS Dictation; macOS does the listening, and tsudo never hears the audio.</span></li>
         </ul>
-        <p class="footnote" id="new-note">* Measured on my own Mac (M5 Pro, 48 GB) outside the app window; not tested on other Macs. Speed: runs of the engine, N-gram + MTP on Auto. First words: six models, through tsudo’s own code. Flash-Next: runs of the engine with the app’s settings. <a href="https://github.com/finnsrnmarx-cloud/tsudo/releases/tag/v0.5.0-beta.6" rel="noopener">Beta 6 release notes</a></p>
+        <p class="footnote" id="new-note">* Measured on my own Mac (M5 Pro, 48 GB) outside the app window; not tested on other Macs. Pictures: one 53,000-token chat, Qwen4 on MLX, time to read the chat before the answer (the whole picture round took 2.0 s instead of 40.8 s). Speed board (since beta 6): runs of the engine, N-gram + MTP on Auto. First words: six models, through tsudo’s own code. Flash-Next: runs of the engine with the app’s settings. <a href="https://github.com/finnsrnmarx-cloud/tsudo/releases/tag/v0.5.0-beta.7" rel="noopener">Beta 7 release notes</a></p>
       </div>
     </section>
 
@@ -311,7 +311,7 @@
           <p class="dl-sub">Free for Apple silicon Macs with macOS 26 or newer. No account. Pick a model inside the app; it downloads only when you click Download.</p>
           <a class="btn btn-primary btn-lg" href="https://github.com/finnsrnmarx-cloud/tsudo/releases/latest/download/tsudo-0.5.0-arm64.dmg" rel="noopener">Download for Mac</a>
           <p class="phone-note">On your phone? <a href="mailto:?subject=tsudo%20for%20my%20Mac&amp;body=tsudo%20runs%20on%20Apple%20silicon%20Macs%3A%20https%3A%2F%2Ftsudo.dev">Email yourself the link</a> for your Mac.</p>
-          <p class="dl-meta">Version 0.5.0-beta.6 · Apple silicon · macOS 26+ · Windows in development</p>
+          <p class="dl-meta">Version 0.5.0-beta.7 · Apple silicon · macOS 26+ · Windows in development</p>
           <p class="dl-links"><a href="https://github.com/finnsrnmarx-cloud/tsudo/releases/latest" rel="noopener">Release notes and checksum</a><a href="https://github.com/finnsrnmarx-cloud/tsudo/blob/main/PRIVACY.md" rel="noopener">Privacy</a></p>
           <p class="dl-about">I’m Finn, a UCLA student, building tsudo since January 2026. I love local AI and couldn’t find the app I wanted, so I built it. It’s free because I want people to use it, and I’d love your suggestions: <a href="https://github.com/finnsrnmarx-cloud/tsudo/issues/new?template=suggestion.yml" rel="noopener">suggest something on GitHub</a> or email <a href="mailto:support@tsudo.dev">support@tsudo.dev</a>. Volunteers welcome too.</p>
         </div>
