@@ -20,7 +20,7 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta property="og:image:alt" content="The tsudo logo, a lavender <ツ>, beside the word tsudo">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"tsudo","description":"The most capable agentic harness for local AI. Runs a GGUF or MLX model from Hugging Face on your own Mac and does real work in your files, terminal and browser, asking before risky steps.","applicationCategory":"DeveloperApplication","operatingSystem":"macOS 26 or newer on Apple silicon","softwareVersion":"0.5.0-beta.8","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"downloadUrl":"https://github.com/finnsrnmarx-cloud/tsudo/releases/latest","url":"https://tsudo.dev/","image":"https://tsudo.dev/assets/og.png"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"tsudo","description":"The most capable agentic harness for local AI. Runs a GGUF or MLX model from Hugging Face on your own Mac and does real work in your files, terminal and browser, asking before risky steps.","applicationCategory":"DeveloperApplication","operatingSystem":"macOS 26 or newer on Apple silicon","softwareVersion":"0.5.0-beta.9","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"downloadUrl":"https://github.com/finnsrnmarx-cloud/tsudo/releases/latest","url":"https://tsudo.dev/","image":"https://tsudo.dev/assets/og.png"}</script>
   <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
@@ -112,7 +112,7 @@
         <div class="hero-mark" aria-hidden="true" data-mark>
           <svg><use href="#tsu-glyph"/></svg>
         </div>
-        <p class="eyebrow-chip hero-seq" style="--d:0"><span class="pulse" aria-hidden="true"></span><a class="chip-link" href="#new">New beta is out · 0.5.0 beta 8 <span aria-hidden="true">→</span></a></p>
+        <p class="eyebrow-chip hero-seq" style="--d:0"><span class="pulse" aria-hidden="true"></span><a class="chip-link" href="#new">New beta is out · 0.5.0 beta 9 <span aria-hidden="true">→</span></a></p>
         <h1 class="hero-title hero-title-long" id="hero-title" data-split>The most capable agentic harness for <em>local AI.</em></h1>
         <p class="hero-sub hero-seq" style="--d:1">Bring a GGUF or MLX model from Hugging Face. tsudo runs it on your own Mac and does real work in your files, terminal and browser, asking before risky steps.</p>
         <div class="hero-ctas hero-seq" style="--d:2">
@@ -153,20 +153,20 @@
       </div>
     </section>
 
-    <!-- NEW IN BETA 8 ------------------------------------------------------>
-    <!-- Numbers: FACTS.md beta.8 entry (Splash board, Flash-Next, the three items); First words: beta.6 entry. Each one keeps its label. -->
+    <!-- NEW IN BETA 9 (speed board since beta 8) ------------------------------>
+    <!-- Words: FACTS.md beta.9 entry. Numbers: beta.8 entry (Splash board, Flash-Next), beta.6 entry (First words). Each one keeps its label. -->
     <section class="feature" id="new" aria-labelledby="new-title">
       <div class="wrap">
         <header class="feature-head">
-          <p class="eyebrow"><span>New</span>0.5.0 beta 8</p>
-          <h2 id="new-title" data-split>Up to <em>460 tokens a second.</em></h2>
-          <p class="lede" data-reveal>tsudo now includes Splash, Inco AI’s open-source engine, and runs Qwen4-35B-A3B, Qwen3.8 Flash-Next, Flint and Ternary Bonsai 27B on it by default, on a Mac with an M3 or later, macOS 26.4 or newer and enough memory (24 GB or more for Qwen4).<a href="#new-note" class="fn-ref" aria-label="See footnote">*</a></p>
+          <p class="eyebrow"><span>New</span>0.5.0 beta 9</p>
+          <h2 id="new-title" data-split>Tasks that <em>keep going.</em></h2>
+          <p class="lede" data-reveal>A task no longer has a limit on steps or tool calls. tsudo stops one only when it gets nowhere, says why, and offers Continue. A message you send meanwhile reaches the model at its next step.</p>
         </header>
 
         <div class="speedboard">
           <figure class="sb-card sb-main edge" data-reveal>
             <figcaption class="sb-head">
-              <span class="sb-kicker">Qwen4-35B-A3B · on Splash · tokens per second</span>
+              <span class="sb-kicker">Qwen4-35B-A3B · on Splash · tokens per second · since beta 8</span>
               <span class="sb-label">My M5 Pro, 48 GB<a href="#new-note" class="fn-ref" aria-label="See footnote">*</a></span>
             </figcaption>
             <p class="sb-big sb-big-main"><span class="grad-coral">462</span> <small>tok/s on rewrites, 190 on code, 116 on prose</small></p>
@@ -177,6 +177,7 @@
               <div class="sbar-row"><span class="sbar-name">Rewrites</span><span class="sbar" style="--v:462"><i class="c-rewrite"></i></span><span class="sbar-val sbar-val-hi">462</span></div>
               <div class="sbar-axis" aria-hidden="true"><span>0</span><span>125</span><span>250</span><span>375</span><span>500</span></div>
             </div>
+            <p class="sb-fine">Splash is Inco AI’s open-source engine. tsudo includes it and uses it by default for the models it can run, on a Mac with an M3 or later, macOS 26.4 or newer and enough memory (24 GB or more for Qwen4).</p>
           </figure>
 
           <div class="sb-side">
@@ -200,11 +201,11 @@
         </div>
 
         <ul class="also" data-reveal>
-          <li><svg aria-hidden="true"><use href="#i-ssd"/></svg><span><b>Long chats.</b> On Splash, Qwen4 loads with its whole 1M-token context: a long chat’s memory goes to a cache on the SSD instead of into swap. On llama.cpp, the context stops before more of the model would be read from the SSD.</span></li>
-          <li><svg aria-hidden="true"><use href="#i-image"/></svg><span><b>Pictures on Splash.</b> A picture in a 53,000-token chat was read in 0.55 s, for a Qwen4 GGUF with its image add-on or Qwen4 on MLX.</span></li>
-          <li><svg aria-hidden="true"><use href="#i-download"/></svg><span><b>Finding models.</b> A new download window: tsudo’s tested picks, Hugging Face search, every build with whether it fits your Mac, and the models already on it.</span></li>
+          <li><svg aria-hidden="true"><use href="#i-target"/></svg><span><b>Helpers.</b> Ask for them in your own words, or give each one its task and its model yourself. They work side by side where your Mac’s memory allows, and every one has a Stop button.</span></li>
+          <li><svg aria-hidden="true"><use href="#i-plug"/></svg><span><b>Your model in other apps.</b> Other programs on your Mac can use the model tsudo runs, in OpenAI’s and Anthropic’s formats. It’s off until you turn it on, needs a key, and answers on your Mac only.</span></li>
+          <li><svg aria-hidden="true"><use href="#i-stop"/></svg><span><b>Four access modes.</b> Full Access is now called Reduced requests. The new Bypass permissions asks nothing in the chat you give it to, so use it only for work you’d let run unattended.</span></li>
         </ul>
-        <p class="footnote" id="new-note">* Measured on my own Mac (M5 Pro, 48 GB); not tested on other Macs. Speed board: runs of Splash 1.8.1 outside the app window, Qwen4-35B-A3B as a 4-bit GGUF, 400 tokens each; beta 7: Qwen4 on MLX with N-gram + MTP, the same kind of run. In the app, a reply with a tool call ran at 201 tok/s. Flash-Next: runs of the engine outside the app window. Pictures: one 53,000-token chat, time to read the chat before the answer. First words (since beta 6): six models, through tsudo’s own code. <a href="https://github.com/finnsrnmarx-cloud/tsudo/releases/tag/v0.5.0-beta.8" rel="noopener">Beta 8 release notes</a></p>
+        <p class="footnote" id="new-note">* Measured on my own Mac (M5 Pro, 48 GB) for beta 8; not tested on other Macs. Speed board: runs of Splash 1.8.1 outside the app window, Qwen4-35B-A3B as a 4-bit GGUF, 400 tokens each; beta 7: Qwen4 on MLX with N-gram + MTP, the same kind of run. In the app, a reply with a tool call ran at 201 tok/s. Flash-Next: runs of the engine outside the app window. First words (since beta 6): six models, through tsudo’s own code. <a href="https://github.com/finnsrnmarx-cloud/tsudo/releases/tag/v0.5.0-beta.9" rel="noopener">Beta 9 release notes</a></p>
       </div>
     </section>
 
@@ -255,11 +256,11 @@
         <ul class="cards cards-3 tiles">
           <li class="card t-lav" data-reveal><svg class="card-ico" aria-hidden="true"><use href="#i-file"/></svg><h3>Files &amp; diffs</h3><p>Every file edit shows as a diff. Revert puts it back exactly if the file hasn’t changed since.</p></li>
           <li class="card t-teal" data-reveal><svg class="card-ico" aria-hidden="true"><use href="#i-terminal"/></svg><h3>Terminal</h3><p>Runs commands in your folder, with a Terminal pane for you too.</p></li>
-          <li class="card t-sky" data-reveal><svg class="card-ico" aria-hidden="true"><use href="#i-globe"/></svg><h3>Browser</h3><p>Opens the sites you allow. Even in Full Access it asks before pressing a control labelled like pay, buy or checkout; it goes by the label.</p></li>
+          <li class="card t-sky" data-reveal><svg class="card-ico" aria-hidden="true"><use href="#i-globe"/></svg><h3>Browser</h3><p>Opens the sites you allow. It asks before pressing a control labelled like pay, buy or checkout (it goes by the label), unless you give the chat Bypass permissions.</p></li>
           <li class="card t-amber" data-reveal><svg class="card-ico" aria-hidden="true"><use href="#i-apps"/></svg><h3>Mac apps <span class="tag">experimental</span></h3><p>Uses your Mac apps, asking as the chat’s Access mode says. Needs Accessibility and Screen Recording.</p></li>
-          <li class="card t-pink" data-reveal><svg class="card-ico" aria-hidden="true"><use href="#i-plug"/></svg><h3>Skills &amp; connectors</h3><p>Start your own skills with <code>/name</code>. MCP connectors ask before each call unless you trust their read-only labels.</p></li>
-          <li class="card t-green" data-reveal><svg class="card-ico" aria-hidden="true"><use href="#i-target"/></svg><h3>Helpers &amp; goals</h3><p>Read-only helpers investigate, workflows repeat your jobs, and Goal mode keeps an outcome and its checks.</p></li>
-          <li class="card t-coral" data-reveal><svg class="card-ico" aria-hidden="true"><use href="#i-stop"/></svg><h3>Access per chat</h3><p>Ask for new access, Always ask or Full Access, chat by chat. Emergency Stop halts a run.</p></li>
+          <li class="card t-pink" data-reveal><svg class="card-ico" aria-hidden="true"><use href="#i-plug"/></svg><h3>Skills &amp; connectors</h3><p>Start your own skills with <code>/name</code>. MCP connectors ask before each call unless you trust their read-only labels or give the chat Bypass permissions.</p></li>
+          <li class="card t-green" data-reveal><svg class="card-ico" aria-hidden="true"><use href="#i-target"/></svg><h3>Helpers &amp; goals</h3><p>Ask for helpers and give each a task of its own. Workflows repeat your jobs, and Goal mode keeps an outcome and its checks.</p></li>
+          <li class="card t-coral" data-reveal><svg class="card-ico" aria-hidden="true"><use href="#i-stop"/></svg><h3>Access per chat</h3><p>From Always ask to Bypass permissions, which asks nothing: you choose, chat by chat. Emergency Stop halts a run.</p></li>
           <li class="card t-lav" data-reveal><svg class="card-ico" aria-hidden="true"><use href="#i-shield"/></svg><h3>Strict tool calls</h3><p>A malformed tool call is refused and the model is asked to retry, never run or repaired.</p></li>
           <li class="card t-teal" data-reveal><svg class="card-ico" aria-hidden="true"><use href="#i-lock"/></svg><h3>No account, no analytics</h3><p>The model runs on your Mac, and nothing is sent to the developer.</p></li>
         </ul>
@@ -280,18 +281,18 @@
           </details>
           <details class="qa" data-reveal>
             <summary><span>Which models does it run?</span><svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
-            <div class="qa-body"><p>The one you choose: GGUF models through llama.cpp, and MLX models, downloaded from Hugging Face inside the app. I run Qwen4-35B-A3B on my own 48 GB Mac; on a smaller Mac, pick a smaller model, and the same tools and safety checks come with it.</p></div>
+            <div class="qa-body"><p>The one you choose: GGUF and MLX models, downloaded from Hugging Face inside the app. tsudo picks the engine: Splash, llama.cpp or MLX. I run Qwen4-35B-A3B on my own 48 GB Mac; on a smaller Mac, pick a smaller model, and the same tools and safety checks come with it.</p></div>
           </details>
           <details class="qa" data-reveal>
             <summary><span>What stays private?</span><svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
             <div class="qa-body">
               <p>The model runs on your Mac. Chats and files leave it only when a chat you’ve given access sends them to a website, connector or program. There are no analytics, and nothing is sent to the developer: no prompts, workspace contents, browser contents or tracking IDs.</p>
-              <p>Model downloads happen only when you start them. After a connector call tsudo may fetch up to four image, audio or video links from its result (public https links only, within your network mode), and pages opened from your workspace may load libraries from cdnjs, jsDelivr or unpkg and fonts from Google Fonts. Diagnostics are never uploaded automatically.</p>
+              <p>Model downloads happen only when you start them. After a connector call tsudo may fetch up to four image, audio or video links from its result, only from the service’s own sites and sites you allow, and pages opened from your workspace may load libraries from cdnjs, jsDelivr or unpkg and fonts from Google Fonts. Diagnostics are never uploaded automatically.</p>
             </div>
           </details>
           <details class="qa" data-reveal>
             <summary><span>Will it do things without asking?</span><svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
-            <div class="qa-body"><p>Only as much as you allow. Each chat has an Access mode: “Ask for new access”, “Always ask” or “Full Access”. The built-in browser asks every time, even in Full Access, before it presses a control labelled like pay, buy or checkout (it goes by the label, so it can miss one that pays under another name), and Emergency Stop halts a run.</p></div>
+            <div class="qa-body"><p>Only as much as you allow. Each chat has an Access mode: “Always ask”, “Ask for new access”, “Reduced requests” or “Bypass permissions”. In the first three, the built-in browser asks every time before it presses a control labelled like pay, buy or checkout (it goes by the label, so it can miss one that pays under another name). Bypass permissions asks nothing, not even before paying or deleting. Only you can switch it on, for one chat at a time. Emergency Stop halts a run in every mode.</p></div>
           </details>
           <details class="qa" data-reveal>
             <summary><span>Does it work offline?</span><svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
@@ -311,7 +312,7 @@
           <p class="dl-sub">Free for Apple silicon Macs with macOS 26 or newer. No account. Pick a model inside the app; it downloads only when you click Download.</p>
           <a class="btn btn-primary btn-lg" href="https://github.com/finnsrnmarx-cloud/tsudo/releases/latest/download/tsudo-0.5.0-arm64.dmg" rel="noopener">Download for Mac</a>
           <p class="phone-note">On your phone? <a href="mailto:?subject=tsudo%20for%20my%20Mac&amp;body=tsudo%20runs%20on%20Apple%20silicon%20Macs%3A%20https%3A%2F%2Ftsudo.dev">Email yourself the link</a> for your Mac.</p>
-          <p class="dl-meta">Version 0.5.0-beta.8 · Apple silicon · macOS 26+ · Windows in development</p>
+          <p class="dl-meta">Version 0.5.0-beta.9 · Apple silicon · macOS 26+ · Windows in development</p>
           <p class="dl-links"><a href="https://github.com/finnsrnmarx-cloud/tsudo/releases/latest" rel="noopener">Release notes and checksum</a><a href="https://github.com/finnsrnmarx-cloud/tsudo/blob/main/PRIVACY.md" rel="noopener">Privacy</a></p>
           <p class="dl-about">I’m Finn, a UCLA student, building tsudo since January 2026. I love local AI and couldn’t find the app I wanted, so I built it. It’s free because I want people to use it, and I’d love your suggestions: <a href="https://github.com/finnsrnmarx-cloud/tsudo/issues/new?template=suggestion.yml" rel="noopener">suggest something on GitHub</a> or email <a href="mailto:support@tsudo.dev">support@tsudo.dev</a>. Volunteers welcome too.</p>
         </div>
